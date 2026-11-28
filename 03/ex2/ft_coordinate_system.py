@@ -17,6 +17,8 @@ def get_player_pos() -> tuple[float, float, float]:
     i = 0
     while i < 3:
         try:
+            if len(cords) != 3:
+                raise ValueError
             cords2[i] = float(cords[i])
         except ValueError, IndexError:
             print('Invalid syntax')
