@@ -1,6 +1,8 @@
 import random
 
 
+# random.sample is used because it selects without replacement
+# unlike random.choices
 def gen_player_achievements(acv: list[str]) -> set[str]:
     gen = set(random.sample(acv, random.randint(6, len(acv) // 2)))
     return gen
