@@ -1,5 +1,5 @@
 import sys
-import typing
+# import typing
 
 
 def reader(nam: str) -> None:
@@ -48,4 +48,3 @@ if __name__ == '__main__':
         reader(sys.argv[1])
     else:
         print('Usage: ft_ancient_text.py <file>')
-
